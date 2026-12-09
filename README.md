@@ -2,7 +2,7 @@
 
 **EN** · [RU](#проекты-по-анализу-данных)
 
-A collection of my data analysis projects. Each one starts with a real business question: where to open a coffee shop, why ads don't pay off, which games to promote, whether a new app design works. I clean and explore the data, test hypotheses, and turn the numbers into clear conclusions and advice for the business.
+A collection some of my data analysis projects. Each one starts with a real business question: where to open a coffee shop, why ads don't pay off, which games to promote, whether a new app design works. I clean and explore the data, test hypotheses, and turn the numbers into clear conclusions and advice for the business.
 
 Every project folder has a short description and a Jupyter notebook with the full analysis.
 
