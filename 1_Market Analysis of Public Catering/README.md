@@ -12,7 +12,7 @@ Market research for an investment fund planning to open a catering business in M
 - Coffee shop deep dive: count by district, 24/7 coverage, ratings, the median cappuccino price by district, and the link between price and rating.
 - Recommendations and a presentation for the investor.
 
-<img src="../assets/bulb.svg" height="20" align="top">**Result**
+<img src="../assets/bulb.svg" height="20" align="top">**Result**<br>
 Coffee shops are the third largest category (1,413 venues, 16.8% of the market). Ratings and prices are highest in the centre and the west, and lowest in the south-east. Recommended location for a new coffee shop: the **North-Western District**. It has the fewest coffee shops (62), the median cappuccino price is slightly above average (165 RUB), and ratings are high, so the service bar is high too. Price and rating are only weakly correlated (r = 0.15).
 
 **Next steps**
@@ -41,6 +41,7 @@ Presentation: [Yandex Disk](https://disk.yandex.ru/i/f00gMRuBv3bssg)
 - Рекомендации и презентация для инвестора.
 
 <img src="../assets/bulb.svg" height="20" align="top">**Результат**
+
 Кофейни - третья по размеру категория (1 413 заведений, 16,8% рынка). Рейтинги и цены выше в центре и на западе, ниже всего на юго-востоке. Рекомендуемое место для новой кофейни - **Северо-Западный округ**: там меньше всего кофеен (62), медианная цена капучино чуть выше средней (165 ₽), а рейтинги высокие, значит, и планка качества сервиса высокая. Цена и рейтинг связаны слабо (r = 0,15).
 
 **Следующие шаги**
