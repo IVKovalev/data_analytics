@@ -4,7 +4,7 @@
 
 Research for an online video game store: find what makes a game sell, so the store can pick promising products and plan its advertising for 2017, and describe the typical player in each region. The dataset has 16,715 games from open sources (sales up to 2016) and 11 fields: name, platform, year of release, genre, sales in North America, Europe, Japan and other regions (millions of copies), critic score, user score and ESRB age rating.
 
-**What was done**
+<img src="../assets/typewriter.svg" height="20" align="top"> **What was done**
 - Data cleaning: column names were brought to one style, `tbd` in the user score was treated as a missing value, and the missing release year was filled with the year of the same game on other platforms. A wrong year was corrected (a DS game dated 1985). Missing ESRB ratings got a separate "no data" category.
 - Total sales across all regions were added for each game.
 - Platform life cycle: games came out for a typical platform over 9 years (median), and a new generation appears several years before the old one fades. Based on this, the analysis used the current period of 2014–2016.
@@ -13,7 +13,9 @@ Research for an online video game store: find what makes a game sell, so the sto
 - Regional player profiles for North America, Europe and Japan: top 5 platforms, top 5 genres and sales by ESRB rating.
 - Hypothesis testing with Welch's t-test (`equal_var=False`): user scores of Xbox One vs PC, and of Action vs Sports.
 
-**Result:** the most promising platforms are **PS4** and **Xbox One**. In 2014–2016 they have the highest sales (about 288 and 140 million copies), and both are only 4 years into their life cycle. Action and Shooter lead in total sales, but Shooter games sell best per game (about 1.3 million copies, against 0.3 million for Action). Critic scores are moderately linked to sales (r = 0.40–0.53 for PS4, PS3 and X360), and user scores are not linked at all (r from −0.17 to −0.04). The regions are different:
+<img src="../assets/bulb.svg" height="20" align="top"> **Result**
+
+The most promising platforms are **PS4** and **Xbox One**. In 2014–2016 they have the highest sales (about 288 and 140 million copies), and both are only 4 years into their life cycle. Action and Shooter lead in total sales, but Shooter games sell best per game (about 1.3 million copies, against 0.3 million for Action). Critic scores are moderately linked to sales (r = 0.40–0.53 for PS4, PS3 and X360), and user scores are not linked at all (r from −0.17 to −0.04). The regions are different:
 - **North America:** PS4 and Xbox One, Shooter and Action, M-rated (17+) games sell best.
 - **Europe:** PS4 has more than half of the top 5 platform sales; Action and Shooter; M-rated games lead.
 - **Japan:** the handheld 3DS (almost half of the top 5 sales), Role-Playing and Action; most games sold have no ESRB rating, as Japan uses its own system.
@@ -35,7 +37,7 @@ The user scores of Action and Sports games do not differ significantly (p = 0.11
 
 Исследование для интернет-магазина видеоигр: найти, от чего зависит успех игры, чтобы выбрать перспективные продукты и спланировать рекламу на 2017 год, и описать типичного игрока каждого региона. В наборе данных 16 715 игр из открытых источников (продажи до 2016 года) и 11 полей: название, платформа, год выпуска, жанр, продажи в Северной Америке, Европе, Японии и других регионах (млн копий), оценка критиков, оценка пользователей и возрастной рейтинг ESRB.
 
-**Что сделано**
+<img src="../assets/typewriter.svg" height="20" align="top"> **Что сделано**
 - Очистка данных: названия столбцов приведены к одному стилю, значение `tbd` в оценке пользователей обработано как пропуск, пропущенный год выпуска заполнен годом выхода той же игры на других платформах. Исправлен неверный год (игра для DS с датой 1985). Для пропусков в рейтинге ESRB выделена отдельная категория «нет данных».
 - Для каждой игры добавлены суммарные продажи по всем регионам.
 - Жизненный цикл платформ: игры для типичной платформы выходят 9 лет (медиана), а новое поколение появляется за несколько лет до угасания старого. Исходя из этого, для анализа выбран актуальный период 2014–2016 годов.
@@ -44,7 +46,9 @@ The user scores of Action and Sports games do not differ significantly (p = 0.11
 - Портреты игроков Северной Америки, Европы и Японии: топ-5 платформ, топ-5 жанров и продажи по рейтингу ESRB.
 - Проверка гипотез t-тестом Уэлча (`equal_var=False`): оценки пользователей Xbox One и PC, а также жанров Action и Sports.
 
-**Результат:** самые перспективные платформы - **PS4** и **Xbox One**. В 2014–2016 годах у них самые высокие продажи (около 288 и 140 млн копий), и обе прошли только 4 года своего жизненного цикла. Action и Shooter лидируют по суммарным продажам, но лучше всего на одну игру продаются шутеры (около 1,3 млн копий против 0,3 млн у Action). Оценки критиков умеренно связаны с продажами (r = 0,40–0,53 для PS4, PS3 и X360), а оценки пользователей не связаны совсем (r от −0,17 до −0,04). Регионы различаются:
+<img src="../assets/bulb.svg" height="20" align="top"> **Результат**
+
+Самые перспективные платформы - **PS4** и **Xbox One**. В 2014–2016 годах у них самые высокие продажи (около 288 и 140 млн копий), и обе прошли только 4 года своего жизненного цикла. Action и Shooter лидируют по суммарным продажам, но лучше всего на одну игру продаются шутеры (около 1,3 млн копий против 0,3 млн у Action). Оценки критиков умеренно связаны с продажами (r = 0,40–0,53 для PS4, PS3 и X360), а оценки пользователей не связаны совсем (r от −0,17 до −0,04). Регионы различаются:
 - **Северная Америка:** PS4 и Xbox One, Shooter и Action, лучше всего продаются игры с рейтингом M (17+).
 - **Европа:** у PS4 больше половины продаж топ-5 платформ; Action и Shooter; лидируют игры с рейтингом M.
 - **Япония:** портативная 3DS (почти половина продаж топ-5), Role-Playing и Action; у большинства проданных игр нет рейтинга ESRB, так как в Японии используется своя система.
