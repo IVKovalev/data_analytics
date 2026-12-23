@@ -12,7 +12,7 @@ Market research for an investment fund planning to open a catering business in M
 - Coffee shop deep dive: count by district, 24/7 coverage, ratings, the median cappuccino price by district, and the link between price and rating.
 - Recommendations and a presentation for the investor.
 
-**Result:** coffee shops are the third largest category (1,413 venues, 16.8% of the market). Ratings and prices are highest in the centre and the west, and lowest in the south-east. Recommended location for a new coffee shop: the **North-Western District**. It has the fewest coffee shops (62), the median cappuccino price is slightly above average (165 RUB), and ratings are high, so the service bar is high too. Price and rating are only weakly correlated (r = 0.15).
+<img src="../assets/bulb.svg" height="20" align="top">**Result:** coffee shops are the third largest category (1,413 venues, 16.8% of the market). Ratings and prices are highest in the centre and the west, and lowest in the south-east. Recommended location for a new coffee shop: the **North-Western District**. It has the fewest coffee shops (62), the median cappuccino price is slightly above average (165 RUB), and ratings are high, so the service bar is high too. Price and rating are only weakly correlated (r = 0.15).
 
 **Next steps**
 - Normalise the district comparison by population and area (coffee shops per 10,000 residents, share of coffee shops among all venues). A low count of coffee shops may mean low demand, not a free niche.
@@ -39,7 +39,7 @@ Presentation: [Yandex Disk](https://disk.yandex.ru/i/f00gMRuBv3bssg)
 - Детальный анализ кофеен: количество по округам, круглосуточные заведения, рейтинги, медианная цена капучино по округам, связь цены и рейтинга.
 - Рекомендации и презентация для инвестора.
 
-**Результат:** кофейни - третья по размеру категория (1 413 заведений, 16,8% рынка). Рейтинги и цены выше в центре и на западе, ниже всего на юго-востоке. Рекомендуемое место для новой кофейни - **Северо-Западный округ**: там меньше всего кофеен (62), медианная цена капучино чуть выше средней (165 ₽), а рейтинги высокие, значит, и планка качества сервиса высокая. Цена и рейтинг связаны слабо (r = 0,15).
+<img src="../assets/bulb.svg" height="20" align="top">**Результат:** кофейни - третья по размеру категория (1 413 заведений, 16,8% рынка). Рейтинги и цены выше в центре и на западе, ниже всего на юго-востоке. Рекомендуемое место для новой кофейни - **Северо-Западный округ**: там меньше всего кофеен (62), медианная цена капучино чуть выше средней (165 ₽), а рейтинги высокие, значит, и планка качества сервиса высокая. Цена и рейтинг связаны слабо (r = 0,15).
 
 **Следующие шаги**
 - Нормировать сравнение округов на население и площадь (кофейни на 10 000 жителей, доля кофеен среди всех заведений). Мало кофеен в округе может означать низкий спрос, а не свободную нишу.
